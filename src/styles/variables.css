@@ -1,0 +1,13 @@
+:root {
+  --bg: #181817;
+  --surface: #1f1f1d;
+  --text: #ede9dd;
+  --muted: #9a968a;
+  --accent: #c8f542;
+  --line: #34332f;
+  --font-display: 'Bricolage Grotesque', 'Helvetica Neue', Arial, sans-serif;
+  --font-body: 'Instrument Sans', system-ui, sans-serif;
+  --s1: 0.5rem; --s2: 1rem; --s3: 1.5rem; --s4: 2.5rem; --s5: 4rem; --s6: 7rem;
+  --pad: clamp(1.25rem, 5vw, 4rem);
+  --max: 1400px;
+}
