@@ -1,11 +1,14 @@
 import { useState } from 'react'
 import { profile } from '../data/profile'
+import { useIsland } from 'motion-island-web/react'
+
 
 const endpoint = import.meta.env.VITE_FORM_ENDPOINT
 
 export default function ContactForm() {
   const [errors, setErrors] = useState({})
   const [status, setStatus] = useState('idle')
+  const island = useIsland({ theme: 'ios', expandedWidth: 300, restOffset: -60, activeOffset: 20 })
 
   if (!endpoint) {
     return (
@@ -40,9 +43,13 @@ async function onSubmit(e) {
 
   setErrors(errs)
 
-  if (Object.keys(errs).length) return
+  if (Object.keys(errs).length) {
+    island.error('Check the form fields')
+    return
+  }
 
   setStatus('sending')
+  island.loading('Sending message...')
 
   try {
     const res = await fetch(endpoint, {
@@ -62,10 +69,12 @@ async function onSubmit(e) {
     }
 
     setStatus('sent')
+    island.success('Message sent')
     form.reset()
   } catch (error) {
     console.error('Contact form error:', error)
     setStatus('error')
+    island.error('Could not send')
   }
 }
 
