@@ -16,7 +16,7 @@ export const projects = [
     problem: 'People in rural areas often cannot quickly find which hospitals are nearby or which emergency resources are available.',
     solution: 'One web application that gathers hospital discovery and resource information in a single searchable place.',
     architecture: 'React front end → Node.js / Express API → Appwrite for data, with Python services and the Groq API for assistant features, and Overpass for map data.',
-    featured: true, displayOrder: 1, art: 'rings',githubUrl:'https://github.com/Pratikkumartulo/RU-MEDIC-SIH.git',coverImage:'rumedic.png' },
+    featured: true, displayOrder: 1, art: 'rings',githubUrl:'https://github.com/Pratikkumartulo/RU-MEDIC-SIH.git',coverImage:'/rumedic.png' },
 
 
   { ...base, id: 'phishguard', slug: 'phishguard', title: 'PhishGuard',
@@ -28,7 +28,7 @@ export const projects = [
     problem: 'Phishing links are easy to miss while browsing, and people need a quick signal before clicking.',
     solution: 'Combine a learned URL classifier with external reputation data and show the result in the browser.',
     architecture: 'Browser extension → Flask API → XGBoost model + VirusTotal API, with results stored in MySQL.',
-    featured: true, displayOrder: 2, art: 'grid',githubUrl:'https://github.com/Pratikkumartulo/PhishGuard.git',coverImage:'phishguard.png' },
+    featured: true, displayOrder: 2, art: 'grid',githubUrl:'https://github.com/Pratikkumartulo/PhishGuard.git',coverImage:'/phishguard.png' },
 
 
   { ...base, id: 'crunchcart', slug: 'crunchcart', title: 'CrunchCart',
@@ -36,7 +36,7 @@ export const projects = [
     overview: 'CrunchCart is a web application from my Python development work. A version is hosted on PythonAnywhere. Add details here once the feature list is confirmed.',
     category: 'Python web app', role: 'Developer',
     technologies: ['Python', 'PythonAnywhere'],
-    featured: true, displayOrder: 3, art: 'diag',githubUrl:'https://github.com/Pratikkumartulo/CrunchCart.git',coverImage:'crunchcart.png'},
+    featured: true, displayOrder: 3, art: 'diag',githubUrl:'https://github.com/Pratikkumartulo/CrunchCart.git',coverImage:'/crunchcart.png'},
 
 
   { ...base, id: 'mentormatch', slug: 'mentormatch', title: 'MentorMatch',
@@ -45,7 +45,27 @@ export const projects = [
     category: 'Full-stack concept', role: 'Developer',
     technologies: ['React', 'Node.js', 'Express', 'MongoDB'],
     features: ['Mentor applications', 'Mentor discovery', 'Communication between users and mentors'],
-    featured: false, displayOrder: 5, art: 'bars',githubUrl:'https://github.com/Pratikkumartulo/MentorMatch.git',coverImage:'mentormatch.png' },
+    featured: false, displayOrder: 5, art: 'bars',githubUrl:'https://github.com/Pratikkumartulo/MentorMatch.git',coverImage:'/mentormatch.png' },
+  
+  { ...base, id: 'motion-island-web', slug: 'motion-island-web', title: 'Motion Island Web',
+    shortDescription: 'An npm package that brings Dynamic Island style notifications to any website.',
+    overview: 'Motion Island Web is an open-source npm package that shows an animated, Dynamic Island style pill on websites. It reports the result of actions such as form submits with loading, success and error states. It works with React, Vue, Svelte or plain HTML and also ships an optional React hook.',
+    category: 'Open-source npm package', role: 'Creator and maintainer', year: '2026',
+    technologies: ['JavaScript', 'Shadow DOM', 'CSS animations', 'React hook', 'TypeScript types', 'npm'],
+    features: [
+      'Loading, success and error states with a promise() helper for async actions',
+      'Configurable size, position, theme and rest/active height (can stay hidden until needed)',
+      'Shadow DOM isolation so site CSS cannot break the island',
+      'Message queue, accessibility attributes and a safe server-side rendering guard',
+      'Optional useIsland() React hook and bundled TypeScript types',
+    ],
+    problem: 'Websites usually show form feedback as plain text or generic toasts, which feel flat compared to native app interactions.',
+    solution: 'A small, dependency-free package that gives any website an animated island notification with one function call.',
+    architecture: 'Framework-agnostic core (createIsland) rendered inside a Shadow DOM, plus a separate React entry point (motion-island-web/react) so non-React projects never need React.',
+    featured: true, displayOrder: 4, art: 'rings',
+    githubUrl: 'https://github.com/Pratikkumartulo/motion-island-web.git',
+    liveUrl: 'https://www.npmjs.com/package/motion-island-web',
+    coverImage: "/island.png" },
   
 ]
 
